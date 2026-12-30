@@ -3,7 +3,7 @@
 닌텐도 3DS 게임 **Danball Senki Baku Boost (ダンボール戦機 爆ブースト)** 의 비공식 한글 패치입니다.
 대사·메뉴·영상 자막 한글화와 함께, 한글 이름·비밀번호 입력과 DLC 수신 복원이 들어 있습니다.
 
-**현재 버전: v1.97** — [Releases에서 받기](../../releases)
+**현재 버전: v2.01** — [Releases에서 받기](../../releases)
 
 > 이 저장소에는 **게임 파일이 들어 있지 않습니다.** 본인이 소유한 게임에서 직접 추출한 원본에 적용하는 패치만 배포합니다.
 
@@ -13,8 +13,8 @@
 
 | 원본 파일 | 받을 파일 | 게임 버전 |
 |---|---|---|
-| `.3ds` 롬 | `Danball-Senki-Baku-Boost-KO-v1.97.zip` (롬판) | Ver 1.1 |
-| `.cia` 파일 | `Danball-Senki-Baku-Boost-KO-v1.97-CIA.zip` (CIA판) | Ver 1.2 |
+| `.3ds` 롬 | `Danball-Senki-Baku-Boost-KO-v2.01.zip` (롬판) | Ver 1.1 |
+| `.cia` 파일 | `Danball-Senki-Baku-Boost-KO-v2.01-CIA.zip` (CIA판) | Ver 1.2 |
 
 ## 필요한 원본
 
@@ -48,9 +48,9 @@ Rev 0, 암호화된 롬, 트리밍된 롬, 이미 패치한 롬에는 적용되�
 
 | | 만들어지는 파일 | 필요한 여유 공간 |
 |---|---|---|
-| 롬판 | `Danball-KO-v1.97-input-(original 또는 simple).3ds` | 2.1GB 이상 |
-| CIA판 본편 | `Danball-KO-v1.97-12-cia-(original 또는 simple).cia` | 6GB 이상 (업데이트 포함) |
-| CIA판 업데이트 | `Danball-KO-v1.97-12-update-(original 또는 simple).cia` | |
+| 롬판 | `Danball-KO-v2.01-input-(original 또는 simple).3ds` | 2.1GB 이상 |
+| CIA판 본편 | `Danball-KO-v2.01-12-cia-(original 또는 simple).cia` | 6GB 이상 (업데이트 포함) |
+| CIA판 업데이트 | `Danball-KO-v2.01-12-update-(original 또는 simple).cia` | |
 
 > **이전 버전에서 올릴 때도 반드시 원본에 적용하세요.** 이미 패치한 파일에 다시 적용할 수 없습니다. 세이브는 그대로 이어지지만, 시작 전에 백업해 두세요.
 
@@ -60,7 +60,7 @@ Rev 0, 암호화된 롬, 트리밍된 롬, 이미 패치한 롬에는 적용되�
 원본 `.3ds`와 `.xdelta` 파일 하나를 골라 적용합니다.
 
 ```
-xdelta3.exe -d -s "Danball Senki Baku Boost (Japan) (Rev 1).3ds" Danball-KO-v1.97-input-original.xdelta Danball-KO-v1.97-input-original.3ds
+xdelta3.exe -d -s "Danball Senki Baku Boost (Japan) (Rev 1).3ds" Danball-KO-v2.01-input-original.xdelta Danball-KO-v2.01-input-original.3ds
 ```
 
 CIA판은 `apply-patch.bat`으로 적용하세요.
@@ -72,12 +72,12 @@ CIA판은 `apply-patch.bat`으로 적용하세요.
 
 | 결과 파일 | SHA-256 |
 |---|---|
-| `Danball-KO-v1.97-input-original.3ds` | `799297DAF989ED6406ECE647B5302CCFE2467364C25404113B532D07779C1445` |
-| `Danball-KO-v1.97-input-simple.3ds` | `33205CB991A5C5750524EF66FDDE7FD3776F504AA7B98626157E4D6D9279F7F8` |
-| `Danball-KO-v1.97-12-cia-original.cia` | `F22C2DA464ACD12767CB8EB8505F8FAA1979A344AEA8251D873097C96340A049` |
-| `Danball-KO-v1.97-12-cia-simple.cia` | `765E4ED9DDBFD9B4A176B5DCC33D3EC8F62380B76899F82304E9A40E4F0EBD36` |
-| `Danball-KO-v1.97-12-update-original.cia` | `A045D1B2845FFE4E2CEAC6D6491D6C34170F63C458A6C460AEDB95E6331C9530` |
-| `Danball-KO-v1.97-12-update-simple.cia` | `C6119A9B970655AE25527A53E981689D411C193842BC93FC40FF5174FAB58B37` |
+| `Danball-KO-v2.01-input-original.3ds` | `999FE92F20EC872254361F0C813AF58BEADF9794A6018603168A42B87382C268` |
+| `Danball-KO-v2.01-input-simple.3ds` | `1978F046E80B48BC06B48E893DD7849BB29EE56C4B1FC7A7DE125AC5D968F767` |
+| `Danball-KO-v2.01-12-cia-original.cia` | `7A51D94689B88EFB2DB96ADE0D628CBE540B5C539FFFB85424EEC37B7734C986` |
+| `Danball-KO-v2.01-12-cia-simple.cia` | `D5B916789A209FBDF96AD353F9DA44C73B165CAD3385A0C5FBE9B422A2ECCC43` |
+| `Danball-KO-v2.01-12-update-original.cia` | `262CECB22F254F9DBFA3FA99C43B3666B36D3B1E71CB2A747CE2CF405BB9D974` |
+| `Danball-KO-v2.01-12-update-simple.cia` | `6AB201AEB91723DA91613FFE8659B862DBE9E219B4E195A5C6FED6C0BCAD4E0B` |
 
 </details>
 
@@ -137,7 +137,7 @@ CIA판은 `apply-patch.bat`으로 적용하세요.
 ## 확인된 것과 아직인 것
 
 - **자동 검사 통과**: 한글 1,307자 입력, 비밀번호 48개 판정, DLC 수신·상점 해금 48건, 결과 파일 해시
-- **아직 플레이로 확인하지 않음**: v1.97에서 바뀐 대사의 실제 화면, 이름 저장·불러오기, 비밀번호 보상 수령, 한글화한 영상 재생, CIA판 설치 후 플레이, 3DS 실기 동작
+- **아직 플레이로 확인하지 않음**: v2.01에서 바뀐 대사의 실제 화면, 이름 저장·불러오기, 비밀번호 보상 수령, 한글화한 영상 재생, CIA판 설치 후 플레이, 3DS 실기 동작
 
 ## 버그 제보
 
@@ -149,6 +149,18 @@ CIA판은 `apply-patch.bat`으로 적용하세요.
 - 스크린샷
 
 ## 변경 내역
+
+### v2.01
+- 배틀 화면의 그림 글자 12종을 읽기 쉽게 다시 그림
+- 원문에 改가 붙은 LBX·무기 이름을 改로 통일 (브루도 改, 데쿠 改, 헤비 소드 改 등, 카드 그림 포함)
+
+### v1.99
+- 무기 이름 약 50종과 쿠노이치 2식(카드 그림 포함), 스프레이, 지각 운동 발전, 목사냥꾼 가토 등 어색한 이름·용어 수정
+
+### v1.98
+- 대사 전체 재검수 약 5,100곳: 직역 투, 뜻이 틀린 문장, 상황에 맞지 않는 말투 수정 (스토리 후반·전투 이벤트·NPC·퀘스트)
+- 용어 통일(파츠, 디오라마, 중요 아이템, 오타레인저 등)
+- 커스터마이즈 튜토리얼과 알림창의 줄 넘침 수정
 
 ### v1.97
 - 대사의 존댓말·반말을 원문 말투와 인물 관계에 맞춰 약 80곳 수정 (첫 배틀 뒤 반·카즈가 점장에게 하는 말, NPC, 사회자 선수 소개 등)
